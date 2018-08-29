@@ -1,4 +1,4 @@
-![Car Simulator Logo](https://github.com/AVL-DiTEST-DiagDev/car-simulator/tree/master/resources/images/ProjectLogoThumb.png?raw=true)Raspberry Pi CarSimulator [![Build Status](https://travis-ci.org/christian-reintges/amos-ss17-proj4.svg?branch=master)](https://travis-ci.org/christian-reintges/amos-ss17-proj4)
+![Car Simulator Logo](https://raw.githubusercontent.com/AVL-DiTEST-DiagDev/car-simulator/master/resources/images/ProjectLogoThumb.png)Raspberry Pi CarSimulator [![Build Status](https://travis-ci.org/christian-reintges/amos-ss17-proj4.svg?branch=master)](https://travis-ci.org/christian-reintges/amos-ss17-proj4)
 
 
 ### Raspberry Pi as a simulated car
