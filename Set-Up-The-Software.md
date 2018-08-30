@@ -10,9 +10,9 @@ Examples:
 * Linux:
 ** Etcher
 
-Those are only some examples. Of course you may use your personal favourite choice as well.
+Those are only some examples. Of course, you may use your personal favorite choice as well.
 
-After the image hs successfully been flashed to the SD Card, just plug it into your Raspberry Pi and boot.
+After the image has successfully been flashed to the SD Card, just plug it into your Raspberry Pi and boot.
 If you have a monitor connected you should the Desktop shortly after.
 
 The image contains a Rasbian desktop version with SocketCAN and ISO-TP ([by Hartkopp](https://github.com/hartkopp/can-isotp)). Since the simulator files are written in LUA, there is also lua version pre-installed in this image.
