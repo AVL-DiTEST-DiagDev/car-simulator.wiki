@@ -6,7 +6,7 @@ cd Desktop/carsim/dist/Debug/GNU-Linux/lua_config/
 ```
 
 #### Basics Communication
-To simulate a ECU (Electronic Control Unit), the Lua file holds various tables describing the data and behavior. Therefore a single ECU has to provide at least a RequesId and a ResponseId to be able to communicate via the CAN ISO-TP protocol. Note: A single Lua file could contain various ECUs.
+To simulate a ECU (Electronic Control Unit), the Lua file holds various tables describing the data and behavior. Therefore a single ECU has to provide at least a RequestId and a ResponseId to be able to communicate via the CAN ISO-TP protocol. Note: A single Lua file could contain various ECUs.
 
 ```lua
 PCM = { -- ECU name
@@ -37,7 +37,7 @@ PCM = {
     }
 }
 ```
-In the example above we created a simulator file that now will answer to the given requests. If we for example fire a request to the carsim and with the request id "0x100" and the DID "F190" we will get a response with "SALGA2EV9HA298784".
+In the example above, we created a simulator file that now will answer to the given requests. If we for example fire a request to the carsim and with the request id "0x100" and the DID "F190" we will get a response with "SALGA2EV9HA298784".
 
 
 #### Integrated Functions
@@ -94,4 +94,4 @@ In case you know the first bytes of a request, but the following bytes are, for 
 ...
 ```
 In this case the Simulator ignores all bytes that are following the 0501 and will always answer with 45 01 00, no matter what appends the defined request.
-With this possibility you can easily write complex data transfer processess like the simulation of the ECU flashing.
+With this possibility you can easily write complex data transfer processes like the simulation of the ECU flashing.
