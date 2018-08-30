@@ -7,13 +7,13 @@ To detect CarSim in your network simply use the carsimCLI.jar with the argument 
 java -jar .\carsimCLI.jar discover
 ```
 
-The discovered simulators will be lsited with their IP Address and Version.
-To use the other otpions of the CLI you'll need this IP address.
+The discovered simulators will be listedwith their IP Address and Version.
+To use the other options of the CLI you'll need this IP address.
 
 #### Transfer new LUA files from PC to Simulator
 
 With the CarSim Control CLI you easily transfer lua files from your computer to the car simulator.
-Therefore you just have to use the transfer command.
+Therefore, you just have to use the transfer command.
 ```
 java -jar .\carsimCLI2.jar transfer hostname path
 ```
@@ -21,7 +21,7 @@ The hostname will be the IP Address of the Simulator, which can be discovered wi
 
 The path will be your new LUA's path on your local machine.
 
-After the file has successfully been transfered. The Simulationserver on the raspberry will restart and load the freshly transfered LUA.
+After the file has successfully been transfered. The Simulationserver on the raspberry will restart and load the freshly transferred LUA.
 
 #### Remotely Delete Files from Simulator
 
@@ -49,7 +49,7 @@ or
 java -jar .\carsimCLI.jar execute hostname restart
 ```
 
-To shutdown the serer manually use:
+To shut down the serer manually use:
 ```
 java -jar .\carsimCLI.jar execute hostname kill
 ```
