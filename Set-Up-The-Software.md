@@ -1,6 +1,6 @@
 You can skip the software setup by using our prepared image. [Download here!](DOWNLOAD LINK HERE)
 
-Download the zipped image, unzip it on your local machine, and flash it to a 32GB SD Card.
+Download the zipped image, unzip it on your local machine, and flash it to a 32GB Micro SD Card.
 To flash images to SD Cards, tehre are a lot of applications that will support you. 
 Examples:
 * Windows:
