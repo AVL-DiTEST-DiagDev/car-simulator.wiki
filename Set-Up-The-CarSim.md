@@ -37,6 +37,7 @@ PCM = {
     }
 }
 ```
+In the example above we created a simulator file that now will answer to the given requests. If we for example fire a request to the carsim and with the request id "0x100" and the DID "F190" we will get a response with "SALGA2EV9HA298784".
 
 
 #### Integrated Functions
