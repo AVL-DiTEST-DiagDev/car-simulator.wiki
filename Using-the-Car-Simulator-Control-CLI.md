@@ -18,7 +18,7 @@ To use the other options of the CLI you'll need this IP address.
 With the CarSim Control CLI you easily transfer lua files from your computer to the car simulator.
 Therefore, you just have to use the transfer command.
 ```
-java -jar .\carsimCLI2.jar transfer hostname path
+java -jar .\carsimCLI.jar transfer hostname path
 ```
 The hostname will be the IP Address of the Simulator, which can be discovered with the step described previously.
 
