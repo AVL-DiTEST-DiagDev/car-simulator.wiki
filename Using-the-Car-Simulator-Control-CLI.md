@@ -10,7 +10,7 @@ To detect CarSim in your network simply use the carsimCLI.jar with the argument 
 java -jar .\carsimCLI.jar discover
 ```
 
-The discovered simulators will be listedwith their IP Address and Version.
+The discovered simulators will be listed with their IP Address and Version.
 To use the other options of the CLI you'll need this IP address.
 
 #### 4. Transfer new LUA files from PC to Simulator
