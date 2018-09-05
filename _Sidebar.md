@@ -4,7 +4,7 @@
 
 [2. Set Up The Software](https://github.com/AVL-DiTEST-DiagDev/car-simulator/wiki/Set-Up-The-Software)
 
-[3. Test if Setup Worked](https://github.com/AVL-DiTEST-DiagDev/car-simulator/wiki/Test-if-the-setup-worked)
+[3. Test if the setup worked](https://github.com/AVL-DiTEST-DiagDev/car-simulator/wiki/Test-if-the-setup-worked)
 
 [4. Set Up The CarSim](https://github.com/AVL-DiTEST-DiagDev/car-simulator/wiki/Set-Up-The-CarSim)
 
