@@ -6,7 +6,7 @@ cd Desktop/carsim/dist/Debug/GNU-Linux/lua_config/
 ```
 
 #### Basics Communication
-To simulate a ECU (Electronic Control Unit), the Lua file holds various tables describing the data and behavior. Therefore a single ECU has to provide at least a RequestId and a ResponseId to be able to communicate via the CAN ISO-TP protocol. Note: A single Lua file could contain various ECUs.
+To simulate an ECU (Electronic Control Unit), the Lua file holds various tables describing the data and behavior. Therefore a single ECU has to provide at least a RequestId and a ResponseId to be able to communicate via the CAN ISO-TP protocol. Note: A single Lua file could contain various ECUs.
 
 ```lua
 PCM = { -- ECU name
@@ -18,7 +18,7 @@ PCM = { -- ECU name
 
 #### Providing the Simulation Data
 
-To provide a set of response data, there are two possibilities. The first option is to do this via a `ReadDataByIdentifier`-table, which holds a set of receiving requests and the corresponding answers. The response answer could be a string or a numerical type. The second option is to provide a `Raw`-table which does basically the same, but  the entire data is provided as a literal hexadecimal string. This makes it possible to harness data sets from previous scans or logs. However, white-spaces in-between the string bytes are ignored to allow a easier way to separate the data sections.
+To provide a set of response data, there are two possibilities. The first option is to do this via a `ReadDataByIdentifier`-table, which holds a set of receiving requests and the corresponding answers. The response answer could be a string or a numerical type. The second option is to provide a `Raw`-table which does basically the same, but  the entire data is provided as a literal hexadecimal string. This makes it possible to harness data sets from previous scans or logs. However, white-spaces in-between the string bytes are ignored to allow an easier way to separate the data sections.
 
 ```lua
 PCM = {
@@ -46,7 +46,7 @@ Since it could be a little inconvenient to provide the entire data set in a stat
 
 The following functions are available:
 
-* `ascii(string)` – Converts a UTF-8 string into a lexical hexadecimal byte string
+* `ascii(string)` – Converts an UTF-8 string into a lexical hexadecimal byte string
 * `toByteResponse(number, number)` – Converts a int number into a hexadecimal byte string
 * `getCurrentSession()` – Returns the current session
 * `switchToSession(number)` – Sets ECU in the given session
@@ -84,7 +84,7 @@ Example:
     },
 ...
 ```
-In case you know the first bytes of a request, but the following bytes are, for example, a sequence, there is also the possibility to us a wildcard for this request.
+In case you know the first bytes of a request, but the following bytes are, for example, a sequence, there is also the possibility to use a wildcard for this request.
 ```lua
 ...
 ["05 01 *"] = function(request)
