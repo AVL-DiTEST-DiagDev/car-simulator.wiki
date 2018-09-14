@@ -1,5 +1,5 @@
 To see if the previous steps worked we use the Car Sim Control CLI. 
-You can download the sourcecode frome [here](https://github.com/AVL-DiTEST-DiagDev/car-simulator-control).
+You can download the sourcecode frome [here](https://github.com/AVL-DiTEST-DiagDev/car-simulator-control/tree/development).
 After downloading the source, you have to build it via maven.
 
 Before running the jar you have to connect your computer to the Raspberry Pi with an Ethernet cable.
