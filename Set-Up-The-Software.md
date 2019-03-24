@@ -12,7 +12,14 @@ Examples:
 
 Those are only some examples. Of course, you may use your personal favorite choice as well.
 
-After the image has successfully been flashed to the SD Card, just plug it into your Raspberry Pi and boot.
+After the image has successfully been flashed to the SD Card, a partition named "Boot" should be available.
+In order to make the can-shield work, open _config.txt_ and change/add the following parameters:
+
+    dtparam=spi=on
+    dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=25
+    dtoverlay=spi-bcm2835-overlay
+
+Now plug the card it into your Raspberry Pi and boot.
 If you have a monitor connected you should see the Desktop shortly after.
 
 The image contains a Rasbian desktop version with SocketCAN and ISO-TP ([by Hartkopp](https://github.com/hartkopp/can-isotp)). Since the simulator files are written in LUA, there is also lua version pre-installed in this image.
