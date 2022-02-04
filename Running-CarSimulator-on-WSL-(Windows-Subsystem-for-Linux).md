@@ -8,7 +8,31 @@ CarSimulator was tested on WSL2 using Ubuntu 20.04
 ## Install SocketCAN drivers
 This is the hard part. Since the default Ubuntu Kernel does not have SocketCAN supported compiled in, you need to recompile the kernel.
 
-tbd.
+* Checkout the WSL Linux Kernel: https://github.com/microsoft/WSL2-Linux-Kernel
+* cd WSL2-Linux-Kernel
+* Switch to the best fitting tag of your current Kernel 
+  * perform a ```uname -r``` to find out your current kernel version
+* cat /proc/config.gz | gunzip > .config
+* make prepare modules_prepare
+* make menuconfig 
+  * Menu will open with your current kernel configuration
+  * In Network check everything regarding CAN
+* make modules
+* make -j $(nproc)
+  * compile the kernel
+* cp vmlinux /mnt/c/Users/{USER_ID}/kernel/
+* In your windows user directory create a file named ```.wslconfig```
+  * Fill the newly created file: 
+``` 
+[wsl2]
+kernel=C:\\Users\\{USER_ID}\\kernel\\vmlinux
+```
+* In an admin powershell now restart the WSL via ````wsl --shutdown```
+* Reconnect to the WSL
+* sudo ip link add dev vcan0 type vxcan
+* sudo ip link set up vcan0
+* sudo ip link set dev vxcan0 up
+* apt install can-utils
 
 ## Compile CarSimulator
 Compiling CarSimulator works in more or less the same way as on RaspberryPi.
