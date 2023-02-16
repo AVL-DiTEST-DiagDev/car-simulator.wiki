@@ -3,8 +3,12 @@ Working on the CarSimulator code can easily be done using Visual Studio Code as 
 When it comes to debugging, you can use the following launch.json. Just put it into the .vscode directory and change the paths and args appropriately.
 You also need the C/C++ Visual Studio Code extension.
 
-`{
-    // Use IntelliSense to learn about possible attributes.    // Hover to view descriptions of existing attributes.    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387    "version": "0.2.0",
+`
+
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
     "configurations": [
         {
             "name": "Car Simulator",
@@ -29,6 +33,7 @@ You also need the C/C++ Visual Studio Code extension.
             ]
         }
     ]
-}`
+}
+`
 
 Debugging can then start by pressing _F5 _or selecting _Run -> Start Debugging_
