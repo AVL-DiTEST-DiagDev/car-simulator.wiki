@@ -9,3 +9,5 @@
 [4. Set Up The CarSim](https://github.com/AVL-DiTEST-DiagDev/car-simulator/wiki/Set-Up-The-CarSim)
 
 [5. Using the Car-Simulator Control CLI](https://github.com/AVL-DiTEST-DiagDev/car-simulator/wiki/Using-the-Car-Simulator-Control-CLI)
+
+[Common Issues](Common-Issues.md)
