@@ -7,7 +7,7 @@ This project provide a [UDS](https://en.wikipedia.org/wiki/Unified_Diagnostic_Se
 ## Getting Started
 
 ### Hardware
-This project originated as simulation to run on the RaspberryPi. So far it has been confirmed to run on Raspberry Pi 3B+ and 4. It should run on any Linux System, though, that provides the necessary libraries. For example [you can run it on WSL](Running-CarSimulator-on-WSL-(Windows-Subsystem-for-Linux).md) when only using virtual CAN or DoIP.
+This project originated as simulation to run on the RaspberryPi. So far it has been confirmed to run on Raspberry Pi 3B+ and 4. It should run on any Linux System, though, that provides the necessary libraries. For example [you can run it on WSL](Running-CarSimulator-on-WSL-(Windows-Subsystem-for-Linux)) when only using virtual CAN or DoIP.
 
 When performing simulation on a real CAN Bus, you need a CAN-Shield for the Raspberry Pi.
 
@@ -19,7 +19,7 @@ This repository contains scripts to build a CarSimulator SD-Card image: https://
 A pre-built image is not, yet publicly available.
 
 After writing the image to the SD-Card, you get a drive or mount called "BOOT".
-Open the file **config.txt** and adapt it to the specific CAN-Shield you are using. See [CAN Shield Configuration](CAN-Shield-Configuration.md) for how to do that.
+Open the file **config.txt** and adapt it to the specific CAN-Shield you are using. See [CAN Shield Configuration](CAN-Shield-Configuration) for how to do that.
 
 There is also a commandline tool to control the CarSimulator, upload simulation files etc.> https://github.com/AVL-DiTEST-DiagDev/car-simulator-control
 To use it you need to connect the RaspberryPi via Network to the host PC.
