@@ -32,6 +32,7 @@ In order to configure the SPI controller of the Raspberry Pi to make it communic
     dtoverlay=spi-bcm2835-overlay
 
   </td>
+  <td></td>
 </tr>
 <tr>
   <td>
