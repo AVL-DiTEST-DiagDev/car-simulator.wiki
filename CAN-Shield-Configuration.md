@@ -12,7 +12,7 @@ In order to configure the SPI controller of the Raspberry Pi to make it communic
   <td></td>
 </tr>
 <tr>
-  <td>![PiCAN 2 DUO](images/PiCAN-2-DUO.jpg)
+  <td><img alt="PiCAN 2 DUO" src="images/PiCAN-2-DUO.jpg"/>
   PiCAN 2 DUO</td>
   <td><pre>
     dtparam=spi=on
