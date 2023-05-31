@@ -12,7 +12,7 @@ When there is no or instable communication with the Simulator there are several 
    * There is a jumper on the CAN-Shield which needs to be connected to activate the resistor
    * Alternatively you can connect a resistor between VCI and Raspberry Pi
 * Is the configuration matching the CAN-Shield you are using?
-   * See [CAN-Shield configuration](CAN-Shield-Configuration.md)
+   * See [CAN-Shield configuration](CAN-Shield-Configuration)
 * Are there incorrect or conflicting Simulation scripts loaded to the simulator?
    * Remove all scripts and load only one which you know is working
    * Then restart the simulator
